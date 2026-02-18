@@ -1,0 +1,36 @@
+.header {
+    background: linear-gradient(90deg, #415BD2 0%, #8DA1F7 100%);
+    padding: 12px 0 0;
+}
+
+.header__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    min-height: 80px;
+}
+
+.header__agreement {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.header__agreement-link {
+    background-color: #2B3143;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 16px;
+    color: #FFFFFF;
+}
+
+.header__agreement-code {
+    background-color: #2B3143;
+    border-radius: 8px;
+    padding: 10px;
+    width: 40px;
+    height: 40px;
+}
