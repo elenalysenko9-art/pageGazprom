@@ -9,3 +9,6 @@
 /* ------------------------------------ */
 @import './blocks/header.css';
 @import './blocks/main-nav.css';
+@import './blocks/finances.css';
+@import './blocks/aside-nav.css';
+@import './blocks/cards.css';

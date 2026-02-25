@@ -1,0 +1,23 @@
+.aside-nav__list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0 0 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 204px;
+}
+
+.aside-nav__item {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 24px;
+}
+
+.aside-nav__link {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: fit-content;
+}
+
